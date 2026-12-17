@@ -1,0 +1,219 @@
+
+/* ========================================
+   CHEF KECIK SHARED NAVBAR COMPATIBILITY
+   Recipes and Baking Classes only
+   ======================================== */
+
+#navbar {
+    width: 100%;
+    position: relative;
+    z-index: 1000;
+}
+
+#navbar .site-header {
+    width: 100%;
+    background: #ffffff;
+    position: relative;
+    z-index: 1000;
+}
+
+#navbar .site-header nav.navbar {
+    display: flex !important;
+    flex-wrap: wrap !important;
+    align-items: center !important;
+    justify-content: space-between !important;
+    width: 100% !important;
+    height: auto !important;
+    min-height: 78px !important;
+    padding: 12px 0 !important;
+    margin: 0 !important;
+    background: #ffffff !important;
+    border-bottom: 1px solid #eee7df;
+}
+
+#navbar .site-header .container-fluid.ck-container {
+    display: flex !important;
+    align-items: center !important;
+    justify-content: space-between !important;
+    flex-wrap: wrap !important;
+    gap: 12px;
+    width: min(1600px, calc(100% - 48px)) !important;
+    max-width: none !important;
+    margin: 0 auto !important;
+    padding: 0 12px !important;
+}
+
+#navbar .site-header .navbar-brand {
+    display: inline-flex !important;
+    align-items: center !important;
+    flex: 0 0 auto !important;
+    width: auto !important;
+    margin: 0 24px 0 0 !important;
+    white-space: nowrap !important;
+    line-height: 1.2 !important;
+}
+
+#navbar .site-header .navbar-brand span {
+    font-family: "Playfair Display", Georgia, serif;
+    font-size: 23px;
+    font-weight: 400;
+    letter-spacing: 0.16em;
+    white-space: nowrap;
+}
+
+#navbar .site-header .navbar-collapse {
+    min-width: 0;
+}
+
+#navbar .site-header .navbar-nav {
+    display: flex !important;
+    flex-wrap: nowrap !important;
+    gap: 6px !important;
+    padding: 0 !important;
+    list-style: none !important;
+    margin-bottom: 0 !important;
+}
+
+#navbar .site-header .nav-item {
+    flex: 0 0 auto !important;
+    list-style: none !important;
+}
+
+#navbar .site-header .nav-link {
+    display: block !important;
+    width: auto !important;
+    padding: 10px 9px !important;
+    margin: 0 !important;
+    font-family: "DM Sans", Arial, sans-serif !important;
+    font-size: 13px !important;
+    font-weight: 400 !important;
+    line-height: 1.4 !important;
+    color: #35281f !important;
+    white-space: nowrap !important;
+    text-decoration: none !important;
+}
+
+#navbar .site-header .nav-link:hover {
+    color: #b9784d !important;
+}
+
+#navbar .site-header .dropdown-menu {
+    z-index: 1100 !important;
+    min-width: 190px;
+    background: white;
+    border: 1px solid #eee7df;
+    border-radius: 10px;
+}
+
+#navbar .site-header .dropdown-item {
+    font-size: 13px !important;
+    padding: 10px 14px !important;
+    white-space: nowrap;
+}
+
+/* DESKTOP */
+
+@media (min-width: 1280px) {
+
+    #navbar .site-header .navbar-collapse {
+        display: flex !important;
+        flex: 1 1 auto !important;
+        align-items: center !important;
+        justify-content: flex-end !important;
+    }
+
+    #navbar .site-header .navbar-nav {
+        flex-direction: row !important;
+        align-items: center !important;
+        margin-left: auto !important;
+    }
+
+    #navbar .site-header .navbar-toggler {
+        display: none !important;
+    }
+
+    #navbar .site-header .dropdown-menu {
+        position: absolute !important;
+    }
+}
+
+/* TABLET AND MOBILE */
+
+@media (max-width: 1279.98px) {
+
+    #navbar .site-header .container-fluid.ck-container {
+        width: calc(100% - 28px) !important;
+    }
+
+    #navbar .site-header .navbar-toggler {
+        display: block !important;
+        margin-left: auto !important;
+        padding: 6px 10px !important;
+        border: 1px solid #e8e0d8 !important;
+        border-radius: 6px !important;
+        background: white !important;
+    }
+
+    #navbar .site-header .navbar-collapse {
+        flex: 0 0 100% !important;
+        width: 100% !important;
+        padding: 0 !important;
+    }
+
+    #navbar .site-header .navbar-collapse:not(.show) {
+        display: none !important;
+    }
+
+    #navbar .site-header .navbar-collapse.show {
+        display: block !important;
+    }
+
+    #navbar .site-header .navbar-nav {
+        display: flex !important;
+        flex-direction: column !important;
+        align-items: stretch !important;
+        width: 100% !important;
+        gap: 0 !important;
+        margin: 10px 0 0 !important;
+        padding: 8px 0 !important;
+    }
+
+    #navbar .site-header .nav-item {
+        width: 100% !important;
+    }
+
+    #navbar .site-header .nav-link {
+        display: block !important;
+        padding: 12px 8px !important;
+        font-size: 14px !important;
+        white-space: normal !important;
+    }
+
+    #navbar .site-header .dropdown-menu {
+        position: static !important;
+        transform: none !important;
+        float: none !important;
+        width: 100% !important;
+        box-shadow: none !important;
+        margin: 0 0 8px !important;
+    }
+
+    #navbar .site-header .dropdown-menu:not(.show) {
+        display: none !important;
+    }
+
+    #navbar .site-header .dropdown-menu.show {
+        display: block !important;
+    }
+}
+
+@media (max-width: 420px) {
+
+    #navbar .site-header .navbar-brand span {
+        font-size: 19px;
+    }
+
+    #navbar .site-header nav.navbar {
+        min-height: 70px !important;
+    }
+}

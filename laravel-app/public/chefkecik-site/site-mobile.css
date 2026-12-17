@@ -1,0 +1,612 @@
+
+/* ============================================
+   CHEF KECIK - MOBILE RESPONSIVE CSS
+   Preserves existing desktop styling
+   ============================================ */
+
+/* Tablet and smaller screens */
+@media (max-width: 991.98px) {
+
+    .ck-container {
+        width: min(1180px, calc(100% - 32px));
+    }
+
+    .site-header .navbar-nav {
+        padding: 12px 0;
+        align-items: stretch;
+    }
+
+    .site-header .navbar-nav .nav-link {
+        padding: 12px 6px;
+    }
+
+    .site-header .dropdown-menu {
+        box-shadow: none;
+        max-width: 100%;
+    }
+
+    main img,
+    footer img,
+    main video,
+    main iframe {
+        max-width: 100%;
+    }
+
+    .section {
+        padding-top: 64px;
+        padding-bottom: 64px;
+    }
+
+    /* HOMEPAGE */
+
+    .hero-inner {
+        grid-template-columns: minmax(0, 1fr);
+        min-height: 0;
+    }
+
+    .hero-copy {
+        min-width: 0;
+        padding: 54px 0 30px;
+    }
+
+    .hero-visual {
+        width: 100%;
+        min-height: 0;
+    }
+
+    .hero-image-wrap {
+        height: 390px;
+        border-radius: 24px;
+    }
+
+    .explore-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .section-heading {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    /* HOMEPAGE ABOUT SECTION */
+
+    .about-preview-grid {
+        grid-template-columns: minmax(0, 1fr);
+        min-height: 0;
+    }
+
+    .about-preview-image {
+        min-height: 0;
+        height: 360px;
+    }
+
+    .about-preview-copy {
+        min-width: 0;
+        padding: 40px;
+    }
+
+    .story-grid,
+    .journal-card,
+    .custom-card {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .story-copy,
+    .journal-copy,
+    .custom-copy {
+        min-width: 0;
+    }
+
+    /* FOOTER */
+
+    .footer-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .footer-bottom {
+        flex-wrap: wrap;
+    }
+
+    /* SHOPPE */
+
+    .shoppe-page .shoppe-container {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 32px;
+    }
+
+    .shoppe-page .shoppe-product-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .shoppe-page .shop-sidebar {
+        min-width: 0;
+    }
+
+    /* BAKING CLASSES */
+
+    .baking-page .baking-class-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .baking-page .private-class-box {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    /* RECIPES */
+
+    .recipe-page .recipe-main-layout {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .recipe-page .recipe-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .recipe-page .recipe-sidebar {
+        min-width: 0;
+    }
+
+    /* RECIPE AND CLASS DETAILS */
+
+    .class-detail-hero,
+    .recipe-detail-hero {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .class-detail-image,
+    .recipe-detail-image {
+        min-height: 360px;
+    }
+
+    .recipe-method-section {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .class-journey-grid,
+    .class-included-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    /* OUTLETS */
+
+    .outlet-page {
+        width: calc(100% - 32px);
+    }
+
+    /* CONTACT */
+
+    .contact-page .contact-container {
+        width: min(1250px, calc(100% - 32px));
+    }
+
+    .contact-page .contact-layout {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .contact-page .contact-cta {
+        align-items: flex-start;
+        gap: 18px;
+    }
+
+    /* MEDIA */
+
+    .collaboration-grid {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 48px;
+    }
+
+    /* EVENTS */
+
+    .event-main-layout,
+    .event-detail-hero,
+    .event-featured {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .event-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .event-container,
+    .event-detail-container {
+        width: calc(100% - 32px);
+    }
+
+    .event-detail-information {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+/* Smaller tablets */
+@media (max-width: 768px) {
+
+    .awards-timeline::before {
+        left: 15px;
+    }
+
+    .award-timeline-item,
+    .award-timeline-item.reverse {
+        display: grid;
+        grid-template-columns: 30px minmax(0, 1fr);
+        min-height: 0;
+        margin-bottom: 45px;
+        direction: ltr;
+    }
+
+    .award-year,
+    .award-timeline-item.reverse .award-year {
+        grid-column: 2;
+        grid-row: 1;
+        text-align: left;
+        padding: 0;
+        margin: 0 0 14px;
+    }
+
+    .award-dot {
+        grid-column: 1;
+        grid-row: 1;
+        margin-top: 9px;
+    }
+
+    .award-card,
+    .award-timeline-item.reverse .award-card {
+        grid-column: 2;
+        grid-row: 2;
+        width: 100%;
+        margin: 0;
+        padding: 0;
+    }
+
+    .event-grid,
+    .event-sidebar,
+    .event-detail-information {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .outlet-images {
+        grid-template-columns: minmax(0, 1fr);
+    }
+}
+
+/* ============================================
+   PHONE - 620px AND BELOW
+   ============================================ */
+
+@media (max-width: 620px) {
+
+    .ck-container {
+        width: calc(100% - 28px);
+    }
+
+    .section {
+        padding-top: 48px;
+        padding-bottom: 48px;
+    }
+
+    .section-heading h2 {
+        font-size: clamp(31px, 9vw, 42px);
+    }
+
+    /* HOMEPAGE HERO */
+
+    .hero-copy {
+        padding: 42px 0 25px;
+    }
+
+    .hero h1 {
+        font-size: clamp(35px, 10vw, 46px);
+        line-height: 1.13;
+    }
+
+    .hero .hero-text {
+        max-width: 100%;
+    }
+
+    .hero .hero-image-wrap {
+        height: 300px;
+        border-radius: 20px;
+    }
+
+    .hero-actions {
+        gap: 9px;
+    }
+
+    .hero-actions .ck-btn {
+        min-height: 44px;
+    }
+
+    /* HOMEPAGE EXPLORE CARDS */
+
+    .explore-grid {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 18px;
+    }
+
+    .explore-card-image {
+        height: 235px;
+    }
+
+    .explore-card-content {
+        padding: 23px;
+    }
+
+    /* HOMEPAGE ABOUT */
+
+    .about-preview-image {
+        height: 290px;
+        min-height: 0;
+    }
+
+    .about-preview-copy {
+        padding: 30px 24px;
+    }
+
+    .about-preview-copy h2 {
+        font-size: clamp(32px, 9vw, 42px);
+    }
+
+    .story-copy,
+    .journal-copy,
+    .custom-copy {
+        padding: 32px 22px;
+    }
+
+    /* FOOTER */
+
+    .footer-grid {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .footer-bottom {
+        flex-direction: column;
+        gap: 14px;
+    }
+
+    /* OUTLETS */
+
+    .outlet-page {
+        padding: 36px 0;
+        width: calc(100% - 28px);
+    }
+
+    .outlet-info {
+        padding: 22px 16px;
+    }
+
+    .outlet-info h1 {
+        font-size: clamp(32px, 9vw, 44px);
+    }
+
+    .outlet-images {
+        gap: 12px;
+    }
+
+    .outlet-images img {
+        height: 235px;
+    }
+
+    /* SHOPPE */
+
+    .shoppe-page {
+        padding: 35px 0 60px;
+    }
+
+    .shoppe-page .shoppe-container {
+        display: block;
+        width: calc(100% - 28px);
+    }
+
+    .shoppe-page .shop-products {
+        margin-top: 28px;
+    }
+
+    .shoppe-page .shop-toolbar {
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .shoppe-page .shoppe-product-grid {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 18px;
+    }
+
+    .shoppe-page .shoppe-product-card {
+        display: flex;
+        flex-direction: column;
+    }
+
+    .shoppe-page .shoppe-product-image {
+        height: auto;
+        min-height: 0;
+        aspect-ratio: 1.22 / 1;
+    }
+
+    .shoppe-page .shoppe-product-description {
+        min-height: 0;
+    }
+
+    /* BAKING CLASSES */
+
+    .baking-page .baking-container {
+        width: calc(100% - 28px);
+    }
+
+    .baking-page .baking-class-grid {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .baking-page .baking-card-image {
+        height: 240px;
+    }
+
+    .baking-page .baking-heading h1 {
+        font-size: clamp(34px, 10vw, 44px);
+    }
+
+    .baking-page .private-class-box {
+        padding: 20px;
+    }
+
+    .baking-page .private-class-button {
+        width: 100%;
+    }
+
+    /* RECIPES */
+
+    .recipe-page .recipe-container {
+        width: calc(100% - 28px);
+    }
+
+    .recipe-page .recipe-grid {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .recipe-page .recipe-card-image {
+        height: 235px;
+    }
+
+    .recipe-page .recipe-heading h1 {
+        font-size: clamp(34px, 10vw, 44px);
+    }
+
+    .recipe-page .recipe-newsletter {
+        padding: 22px;
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .recipe-page .recipe-newsletter-form {
+        width: 100%;
+    }
+
+    /* CLASS AND RECIPE DETAILS */
+
+    .class-detail-container,
+    .recipe-detail-container {
+        width: calc(100% - 28px);
+    }
+
+    .class-detail-image,
+    .recipe-detail-image {
+        min-height: 270px;
+    }
+
+    .class-detail-copy,
+    .recipe-detail-copy {
+        padding: 30px 22px;
+    }
+
+    .class-detail-info,
+    .recipe-detail-meta,
+    .class-learning-grid,
+    .class-journey-grid,
+    .class-included-grid {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    /* CONTACT */
+
+    .contact-page {
+        padding: 36px 0 60px;
+    }
+
+    .contact-page .contact-container {
+        width: calc(100% - 28px);
+    }
+
+    .contact-page .contact-heading {
+        margin-bottom: 30px;
+    }
+
+    .contact-page .contact-heading h1 {
+        font-size: clamp(36px, 10vw, 48px);
+    }
+
+    .contact-page .contact-form-card {
+        padding: 24px 18px;
+    }
+
+    .contact-page .contact-row {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 0;
+    }
+
+    .contact-page .contact-info-card {
+        padding: 20px 15px;
+        gap: 12px;
+    }
+
+    .contact-page .contact-cta {
+        padding: 22px;
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .contact-page .contact-cta-button {
+        width: 100%;
+    }
+
+    .contact-page .contact-field input,
+    .contact-page .contact-field textarea {
+        font-size: 16px;
+    }
+
+    /* EVENTS */
+
+    .event-grid {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .event-heading h1 {
+        font-size: clamp(34px, 9vw, 42px);
+    }
+
+    .event-detail-copy h1 {
+        font-size: 32px;
+    }
+
+    .event-featured-content {
+        padding: 24px 18px;
+    }
+
+    .event-detail-image {
+        height: 260px;
+    }
+
+    .event-detail-info-card {
+        padding: 22px;
+    }
+
+    .event-newsletter {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    /* MENU */
+
+    .menu-page {
+        padding: 35px 0 55px;
+    }
+
+    .menu-header h1 {
+        font-size: clamp(35px, 10vw, 48px);
+    }
+
+    .menu-image {
+        height: 170px;
+    }
+}
+
+/* Very small phones */
+@media (max-width: 380px) {
+
+    .hero-actions .ck-btn {
+        font-size: 10px;
+        padding: 0 12px;
+    }
+
+    .contact-page .contact-topic {
+        padding: 0 12px;
+    }
+}
